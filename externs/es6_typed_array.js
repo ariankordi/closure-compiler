@@ -41,7 +41,6 @@
  * @implements {IArrayLike<number>}
  * @implements {Iterable<number>}
  * @extends {ArrayBufferView}
- * @throws {Error}
  * @modifies {arguments} If the user passes a backing array, then indexed
  *     accesses will modify the backing array. JSCompiler does not model
  *     this well. In other words, if you have:
@@ -372,7 +371,6 @@ Int8Array.prototype[Symbol.iterator] = function() {};
  * @implements {IArrayLike<number>}
  * @implements {Iterable<number>}
  * @extends {ArrayBufferView}
- * @throws {Error}
  * @modifies {arguments} If the user passes a backing array, then indexed
  *     accesses will modify the backing array. JSCompiler does not model
  *     this well. In other words, if you have:
@@ -703,7 +701,6 @@ Uint8ClampedArray.prototype[Symbol.iterator] = function() {};
  * @implements {IArrayLike<number>}
  * @implements {Iterable<number>}
  * @extends {ArrayBufferView}
- * @throws {Error}
  * @modifies {arguments} If the user passes a backing array, then indexed
  *     accesses will modify the backing array. JSCompiler does not model
  *     this well. In other words, if you have:
@@ -1034,7 +1031,6 @@ Int16Array.prototype[Symbol.iterator] = function() {};
  * @implements {IArrayLike<number>}
  * @implements {Iterable<number>}
  * @extends {ArrayBufferView}
- * @throws {Error}
  * @modifies {arguments} If the user passes a backing array, then indexed
  *     accesses will modify the backing array. JSCompiler does not model
  *     this well. In other words, if you have:
@@ -1365,7 +1361,6 @@ Uint16Array.prototype[Symbol.iterator] = function() {};
  * @implements {IArrayLike<number>}
  * @implements {Iterable<number>}
  * @extends {ArrayBufferView}
- * @throws {Error}
  * @modifies {arguments} If the user passes a backing array, then indexed
  *     accesses will modify the backing array. JSCompiler does not model
  *     this well. In other words, if you have:
@@ -1696,7 +1691,6 @@ Int32Array.prototype[Symbol.iterator] = function() {};
  * @implements {IArrayLike<number>}
  * @implements {Iterable<number>}
  * @extends {ArrayBufferView}
- * @throws {Error}
  * @modifies {arguments} If the user passes a backing array, then indexed
  *     accesses will modify the backing array. JSCompiler does not model
  *     this well. In other words, if you have:
@@ -2027,7 +2021,6 @@ Uint32Array.prototype[Symbol.iterator] = function() {};
  * @implements {IArrayLike<number>}
  * @implements {Iterable<number>}
  * @extends {ArrayBufferView}
- * @throws {Error}
  * @modifies {arguments} If the user passes a backing array, then indexed
  *     accesses will modify the backing array. JSCompiler does not model
  *     this well. In other words, if you have:
@@ -2358,7 +2351,6 @@ Float16Array.prototype[Symbol.iterator] = function() {};
  * @implements {IArrayLike<number>}
  * @implements {Iterable<number>}
  * @extends {ArrayBufferView}
- * @throws {Error}
  * @modifies {arguments} If the user passes a backing array, then indexed
  *     accesses will modify the backing array. JSCompiler does not model
  *     this well. In other words, if you have:
@@ -2689,7 +2681,6 @@ Float32Array.prototype[Symbol.iterator] = function() {};
  * @implements {IArrayLike<number>}
  * @implements {Iterable<number>}
  * @extends {ArrayBufferView}
- * @throws {Error}
  * @modifies {arguments} If the user passes a backing array, then indexed
  *     accesses will modify the backing array. JSCompiler does not model
  *     this well. In other words, if you have:
@@ -3020,7 +3011,6 @@ Float64Array.prototype[Symbol.iterator] = function() {};
  * @implements {IArrayLike<number>}
  * @implements {Iterable<number>}
  * @extends {ArrayBufferView}
- * @throws {Error}
  * @modifies {arguments} If the user passes a backing array, then indexed
  *     accesses will modify the backing array. JSCompiler does not model
  *     this well. In other words, if you have:
@@ -3494,7 +3484,6 @@ Uint8Array.prototype.toHex = function() {};
  * @implements {IArrayLike<bigint>}
  * @implements {Iterable<bigint>}
  * @extends {ArrayBufferView}
- * @throws {Error}
  * @modifies {arguments}
  */
 function BigInt64Array(lengthOrArrayOrBuffer, byteOffset, bufferLength) {}
@@ -3815,7 +3804,6 @@ BigInt64Array.prototype[Symbol.iterator] = function() {};
  * @implements {IArrayLike<bigint>}
  * @implements {Iterable<bigint>}
  * @extends {ArrayBufferView}
- * @throws {Error}
  * @modifies {arguments}
  */
 function BigUint64Array(lengthOrArrayOrBuffer, byteOffset, bufferLength) {}
